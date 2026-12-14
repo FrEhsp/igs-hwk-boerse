@@ -1,9 +1,18 @@
 {
-    "stand": 1797189551,
+    "stand": 1797283129,
     "plz": "34302",
     "umkreis": 25,
     "quelle": "https://hwk-kassel.odav.de/43,50,jpguestsearch.html",
     "liste": [
+        {
+            "nr": "7054",
+            "typ": "Ausbildungsstelle",
+            "beruf": "Anlagenmechaniker für Sanitär-, Heizungs- und Klimatechnik (m/w/d) - Sanitärtechnik (2x)",
+            "firma": "Schnelle GmbH & Co KG",
+            "ab": "2027-08-01",
+            "plz": "34117",
+            "ort": "Kassel"
+        },
         {
             "nr": "7053",
             "typ": "Ausbildungsstelle",
@@ -339,6 +348,11 @@
         }
     ],
     "det": {
+        "7054": {
+            "a": "hs",
+            "p": 0,
+            "g": 764
+        },
         "7053": {
             "a": "hs",
             "p": 0,
