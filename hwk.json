@@ -1,5 +1,5 @@
 {
-    "stand": 1798720382,
+    "stand": 1798808422,
     "plz": "34302",
     "umkreis": 25,
     "quelle": "https://hwk-kassel.odav.de/43,50,jpguestsearch.html",
@@ -77,33 +77,6 @@
             "ort": "Kassel"
         },
         {
-            "nr": "7012",
-            "typ": "FOS Praktika",
-            "beruf": "Fachpraktiker für Kfz-Mechatronik (m/w/d)",
-            "firma": "Autohaus Bibbig GmbH",
-            "ab": "",
-            "plz": "34246",
-            "ort": "Vellmar"
-        },
-        {
-            "nr": "7011",
-            "typ": "FOS Praktika",
-            "beruf": "Fachpraktiker für Elektronik (m/w/d)",
-            "firma": "Autohaus Bibbig GmbH",
-            "ab": "",
-            "plz": "34246",
-            "ort": "Vellmar"
-        },
-        {
-            "nr": "7010",
-            "typ": "FOS Praktika",
-            "beruf": "Fachkraft für Lagerlogistik (m/w/d)",
-            "firma": "Autohaus Bibbig GmbH",
-            "ab": "",
-            "plz": "34246",
-            "ort": "Vellmar"
-        },
-        {
             "nr": "6986",
             "typ": "Schulpraktika",
             "beruf": "Fachverkäufer im Lebensmittelhandwerk (m/w/d) - Konditorei (2x)",
@@ -129,15 +102,6 @@
             "ab": "",
             "plz": "34125",
             "ort": "Kassel"
-        },
-        {
-            "nr": "6983",
-            "typ": "Schulpraktika",
-            "beruf": "Tischler (m/w/d) (2x)",
-            "firma": "Günther Innenausbau GmbH & Co. KG",
-            "ab": "",
-            "plz": "34302",
-            "ort": "Guxhagen"
         },
         {
             "nr": "6967",
@@ -248,26 +212,8 @@
             "ort": "Spangenberg"
         },
         {
-            "nr": "6853",
-            "typ": "FOS Praktika",
-            "beruf": "Zimmerer (m/w/d)",
-            "firma": "Wilhelm Mette GmbH Zimmererbetrieb",
-            "ab": "",
-            "plz": "34308",
-            "ort": "Bad Emstal"
-        },
-        {
             "nr": "6806",
             "typ": "FOS Praktika",
-            "beruf": "Kaufmann für Büromanagement (m/w/d) (3x)",
-            "firma": "Pi-TeG GmbH",
-            "ab": "",
-            "plz": "34587",
-            "ort": "Felsberg"
-        },
-        {
-            "nr": "6805",
-            "typ": "Ferienpraktika",
             "beruf": "Kaufmann für Büromanagement (m/w/d) (3x)",
             "firma": "Pi-TeG GmbH",
             "ab": "",
@@ -282,24 +228,6 @@
             "ab": "2027-07-01",
             "plz": "34123",
             "ort": "Kassel"
-        },
-        {
-            "nr": "6758",
-            "typ": "Schulpraktika",
-            "beruf": "Kaufmann für Büromanagement (m/w/d) (3x)",
-            "firma": "Pi-TeG GmbH",
-            "ab": "",
-            "plz": "34587",
-            "ort": "Felsberg"
-        },
-        {
-            "nr": "6757",
-            "typ": "Schulpraktika",
-            "beruf": "Elektroniker (m/w/d) - Energie- und Gebäudetechnik (3x)",
-            "firma": "Pi-TeG GmbH",
-            "ab": "",
-            "plz": "34587",
-            "ort": "Felsberg"
         },
         {
             "nr": "6737",
@@ -388,21 +316,6 @@
             "p": 0,
             "g": 900
         },
-        "7012": {
-            "a": "egal",
-            "p": 0,
-            "g": 0
-        },
-        "7011": {
-            "a": "egal",
-            "p": 0,
-            "g": 0
-        },
-        "7010": {
-            "a": "egal",
-            "p": 0,
-            "g": 0
-        },
         "6986": {
             "a": "egal",
             "p": 1,
@@ -416,11 +329,6 @@
         "6984": {
             "a": "egal",
             "p": 1,
-            "g": 0
-        },
-        "6983": {
-            "a": "rs",
-            "p": 0,
             "g": 0
         },
         "6967": {
@@ -483,17 +391,7 @@
             "p": 0,
             "g": 724
         },
-        "6853": {
-            "a": "rs",
-            "p": 0,
-            "g": 0
-        },
         "6806": {
-            "a": "rs",
-            "p": 0,
-            "g": 0
-        },
-        "6805": {
             "a": "rs",
             "p": 0,
             "g": 0
@@ -502,16 +400,6 @@
             "a": "hs",
             "p": 0,
             "g": 930
-        },
-        "6758": {
-            "a": "rs",
-            "p": 0,
-            "g": 0
-        },
-        "6757": {
-            "a": "rs",
-            "p": 0,
-            "g": 0
         },
         "6737": {
             "a": "egal",
